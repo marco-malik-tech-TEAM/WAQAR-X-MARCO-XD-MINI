@@ -1,0 +1,8 @@
+[phases.setup]
+nixPkgs = ["...", "ffmpeg", "python3", "fontconfig"]
+
+[phases.install]
+cmds = ["npm install --no-audit --no-fund --legacy-peer-deps"]
+
+[variables]
+NIXPACKS_NODE_VERSION = "22"
